@@ -1,0 +1,36 @@
+# 系統
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# 機密
+.env
+.env.local
+*.key
+*.pem
+secrets/
+
+# 建置產物
+build/
+dist/
+*.o
+*.obj
+*.exe
+*.elf
+*.bin
+*.hex
+
+# 相依套件
+node_modules/
+__pycache__/
+*.pyc
+
+# Log
+*.log
+logs/
